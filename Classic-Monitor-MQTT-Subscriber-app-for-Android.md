@@ -12,6 +12,7 @@ Disable the Auto Detect Classic and click Apply. If the app managed to detect yo
 <img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig1.PNG" width="320"/>
 <img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig2.PNG" width="320"/>
 
+
 Restart the app and click the settings gear.
 
 Set MQTT mode as MQTT Subscriber.
