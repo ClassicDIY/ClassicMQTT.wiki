@@ -1,11 +1,11 @@
 #  Home Assistant Integration
 
-### Video tutorials
+## Video tutorials
 * [Home Assistant Installation with MQTT](https://www.youtube.com/watch?v=sVqyDtEjudk)
 * [Home Assistant Community Store - Install and Setup Walkthrough](https://www.youtube.com/watch?v=aJTTCAvzpIU&t=727s) (to install the required [canvas-gauge-card](https://github.com/custom-cards/canvas-gauge-card))
 * [Understanding MQTT](https://www.youtube.com/watch?v=NjKK5ab0-Kk)
 
-### Useful tools
+## Useful tools
 * [MQTTfx](https://mqttfx.jensd.de/)
 * [MQTT Explorer](http://mqtt-explorer.com/)
 
