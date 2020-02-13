@@ -1,4 +1,4 @@
-The Classic Monitor MQTT Subscriber app for Android is available here;
+A beta version of the Classic Monitor MQTT Subscriber app for Android is available here;
 
 [Android App](https://drive.google.com/open?id=1cQhjAWIH4PhgNMwWsTN4Lxa3oNaQ4q0p)
 
