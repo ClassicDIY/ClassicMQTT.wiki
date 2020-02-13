@@ -3,7 +3,7 @@
 The ESP32 Classic MQTT publisher will read data from your classic over Modbus and publish it to a MQTT broker. 
 If you use a cloud based broker like [dioty](http://www.dioty.co/) then your classic data can be accessed from anywhere on the internet using the [Android MQTT subscriber App](https://github.com/graham22/ClassicMQTT/wiki/Classic-Monitor-MQTT-Subscriber-app-for-Android).
 
-Note: Since the classic only supports one network connection over TCP, you must turn off the ESP32 when using the midnite solar local application. However you can use both HomeAssistant and the [Android MQTT subscriber App](https://github.com/graham22/ClassicMQTT/wiki/Classic-Monitor-MQTT-Subscriber-app-for-Android) at the same time.
+Note: Since the classic only supports one network connection over TCP, you must turn off the ESP32 when using the midnite solar local application. However you can use both [HomeAssistant](https://github.com/graham22/ClassicMQTT/wiki/Home-Assistant) and the [Android MQTT subscriber App](https://github.com/graham22/ClassicMQTT/wiki/Classic-Monitor-MQTT-Subscriber-app-for-Android) at the same time.
 
 ## Useful tools
 * [MQTTfx](https://mqttfx.jensd.de/)
