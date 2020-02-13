@@ -9,7 +9,7 @@ Note: Since the classic only supports one network connection over TCP, you must 
 * [MQTTfx](https://mqttfx.jensd.de/)
 * [MQTT Explorer](http://mqtt-explorer.com/)
 
-Below is a list of MQTT topics assuming the "ThingName" is set to "ClassicMQTT" in the ESP32 Wifi setup.
+### Below is a list of MQTT topics assuming the "ThingName" is set to "ClassicMQTT" in the ESP32 Wifi setup.
 
 ## Telemetry
 * ClassicMQTT/tele/LWT = Offline
