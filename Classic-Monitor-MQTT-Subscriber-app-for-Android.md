@@ -6,7 +6,7 @@ If you have Google Drive installed on your device, simply click on the link to i
 You might be asked to allow the installation of an app from an unknown source.
 
 
-<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig1.PNG" width="640"/>
-<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig2.PNG" width="640"/>
-<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig3.PNG" width="640"/>
+<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig1.PNG" width="320"/>
+<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig2.PNG" width="320"/>
+<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig3.PNG" width="320"/>
 
