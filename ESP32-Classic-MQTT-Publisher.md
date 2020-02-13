@@ -1,6 +1,15 @@
 # ESP32 Classic MQTT Publisher 
 
-Assuming the "ThingName" is set to "ClassicMQTT" in the ESP32 Wifi setup.
+The ESP32 Classic MQTT publisher will read data from your classic over Modbus and publish it to a MQTT broker. 
+If you use a cloud based broker like [dioty](http://www.dioty.co/) then your classic data can be accessed from anywhere on the internet using the Android subscriber app.
+
+Note: Since the classic only supports one network connection over TCP, you must turn off the ESP32 when using the midnite solar local application. However you can use both HomeAssistant and the [Android MQTT subscriber App](https://github.com/graham22/ClassicMQTT/wiki/Classic-Monitor-MQTT-Subscriber-app-for-Android) at the same time.
+
+## Useful tools
+* [MQTTfx](https://mqttfx.jensd.de/)
+* [MQTT Explorer](http://mqtt-explorer.com/)
+
+Below is a list of MQTT topics assuming the "ThingName" is set to "ClassicMQTT" in the ESP32 Wifi setup.
 
 ## Telemetry
 * ClassicMQTT/tele/LWT = Offline
