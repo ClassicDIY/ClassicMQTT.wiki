@@ -1,6 +1,4 @@
-# Welcome to the ClassicMQTT wiki!
-
-##  Home Assistant integration
+#  Home Assistant Integration
 
 ### Video tutorials
 * [Home Assistant Installation with MQTT](https://www.youtube.com/watch?v=sVqyDtEjudk)
