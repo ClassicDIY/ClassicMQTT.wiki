@@ -7,6 +7,8 @@
 
 Home assistant configuration files can be found in [code/HomeAssistant](https://github.com/graham22/ClassicMQTT/tree/master/code/HomeAssistant)
 
-<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/HASS.PNG" width="640"/>
+<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/HASS.PNG" width="800"/>
+
+Use HomeAssistant Raw Config Editor to copy and paste the content of [code/HomeAssistant/ui-lovelace.yaml](https://github.com/graham22/ClassicMQTT/blob/master/code/HomeAssistant/ui-lovelace.yaml) into your ui configuration
 
 
