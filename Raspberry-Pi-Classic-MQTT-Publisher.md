@@ -1,5 +1,3 @@
-# Classic Monitor MQTT Publisher Python Implementation
-
 The code in this repository will read data from your Midnite Classic over the TCP based MODBUS interface and publish it to an MQTT broker. It is a read-only program with respect to the Solar Controller, it does not write any data to Classic. It is intended to be used with the Classic Monitor tool developed by Graham, but can also be used to make the data from your Midnite Classic available for other purposes by simply connecting the the MQTT broker and subscribing to the proper subjects.  
 
 The software is provided "AS IS", WITHOUT WARRANTY OF ANY KIND, express or implied.
