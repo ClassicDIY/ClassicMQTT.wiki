@@ -41,7 +41,7 @@ Make sure that you have access to an MQTT broker; either install one on your ser
     pip install pymodbus paho-mqtt timeloop
     ```   
 3. Install or setup access to an MQTT server like [Dioty](http://www.dioty.co/).  Make sure that you have a username and password defined
-4. Run the program from the command line where the classic_mqtt.py is located with t eproper parameters:  
+4. Run the program from the command line where the classic_mqtt.py is located with the proper parameters:  
     ```
     python3 classic_mqtt.py --classic <ClassicHost> --classic_port <502> --mqtt <127.0.0.1> --mqtt_root <ClassicMQTT> --mqtt_user <username> --mqtt_pass <password>
     ```
