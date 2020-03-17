@@ -25,7 +25,7 @@ Enter the MQTT user & password
 
 Set the Root Topic to what you entered for the 'ThingName' during the ESP32 setup (defaults to ClassicMQTT)
 
-<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig3.PNG" width="320"/>
+<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig4.PNG" width="320"/>
 
 Hit Apply, restart the app.
 
