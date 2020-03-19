@@ -46,5 +46,6 @@ The Log level can be set in the platform.ini file by setting APP_LOG_LEVEL to on
 * #define ARDUHAL_LOG_LEVEL_DEBUG      (4)
 * #define ARDUHAL_LOG_LEVEL_VERBOSE    (5)
 
-The [firmware.bin](https://github.com/graham22/ClassicMQTT/releases) file is available if you simply want to upload the ESP32 code using a [ESP32 Flash Download Tool](http://iot-bits.com/esp32/esp32-flash-download-tool-tutorial/)
+The [firmware.bin](https://github.com/graham22/ClassicMQTT/releases) file is available if you simply want to upload the ESP32 code using a [ESP32 Flash Download Tool](https://www.espressif.com/en/products/hardware/esp32/resources)
+ under Tools download "Flash Download Tools (ESP8266 & ESP32)".
 
