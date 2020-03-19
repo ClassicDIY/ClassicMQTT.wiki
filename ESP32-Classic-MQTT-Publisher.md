@@ -23,9 +23,9 @@ With the ESP32 connected to the PC's usb port, press the PlatformIO Upload (->) 
 <p>
 Once programmed, reboot the ESP32, the led will flash when it's in AP mode. Using a wireless device, select the "ClassicMQTT" wifi access point with "ClassicMQTT" as the AP password. 
 </p>
-<p>
-Please refer to [this github project](https://github.com/prampec/IotWebConf) for more details.
-</p>
+
+(Please refer to this github project https://github.com/prampec/IotWebConf for more details.)
+
 <p align="center">
   <img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/SetupPage.PNG" width="640"/>
   
