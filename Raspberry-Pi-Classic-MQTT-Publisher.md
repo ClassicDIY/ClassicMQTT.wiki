@@ -18,7 +18,8 @@ When it comes time to run the program, there are parameters that can be set or p
 **Parameters:**  
 ```  
 --classic <ClassicHost>     : The IP address of your Midnite Classic Solar Controller, no default.  
---classic_port <502>        : The prot for the Classic MODBUS, defaults to 502 if unspecified.  
+--classic_port <502>        : The prot for the Classic MODBUS, defaults to 502 if unspecified. 
+--classic_name <MyClassic>  : The name you use in the android app when adding the classic in the nav bar
 --mqtt <127.0.0.1>          : The IP or URL of the MQTT Broker, defaults to 127.0.0.1 if unspecified.  
 --mqtt_port <1883>          : The port to you to connect to the MQTT Broker, defaults to 1883 if unspecified.  
 --mqtt_root <ClassicMQTT>   : The root for your MQTT topics, defaults to ClassicMQTT if unspecified.  
@@ -60,7 +61,7 @@ Using the "Dockerfile" in this directory will allow an image to be built that ca
     ```
 4. Run the docker image and pass the parameters (substituing the correct values for parameter values):  
     ```
-    docker run classic_mqtt --classic <ClassicHost> --classic_port <502> --mqtt <127.0.0.1> --mqtt_port <1883> --mqtt_root <ClassicMQTT> --mqtt_user <username> --mqtt_pass <password>
+    docker run classic_mqtt --classic <ClassicHost> --classic_port <502> --classic_name MyClassic --mqtt <127.0.0.1> --mqtt_port <1883> --mqtt_root <ClassicMQTT> --mqtt_user <username> --mqtt_pass <password>
     ```
 ### **3. Using docker-compose**
 Use this method if you want to automatically install an MQTT broker (mosquitto) locally and run the program at the same time. This method takes advantage of docker-compose which will build a system that includes both an MQTT service and a service running the classic_mqtt.py script automatically. The definition for thse services are in classic_mqtt_compose.yml. If you are pushing your data to the internet, this may not be the preferred method for you.
@@ -70,6 +71,7 @@ Note: if you need to change anything in the yml file or the ".env" file, you nee
     ```
     CLASSIC=<IP address or URL>  
     CLASSIC_PORT=<Port usually 502>
+    CLASSIC_NAME=MyClassic
     MQTT_ROOT=ClassicMQTT 
     MQTT_USER=ClassicPublisher 
     MQTT_PASS=ClassicPub123
