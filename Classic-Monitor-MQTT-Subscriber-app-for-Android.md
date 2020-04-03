@@ -29,5 +29,6 @@ Hit Apply, restart the app.
 
 Hit the 'hamburger' icon to expose the navigation bar, hit '+' and enter the classic name you used when you setup the ClassicMQTT publisher.
 
+<img src="https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/NavBar.PNG" width="320"/>
 
 
