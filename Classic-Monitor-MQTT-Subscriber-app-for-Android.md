@@ -15,21 +15,21 @@ Disable the Auto Detect Classic and click Apply. If the app managed to detect yo
 
 Restart the app and click the settings gear.
 
-Set MQTT mode as MQTT Subscriber.
+Set the Protocol to MQTT.
 
-Enter the IP address of your MQTT broker (same as Home Assistant if you are using the mosquito broker)
+Enter the IP address or uri of your MQTT broker.
 
 Enter the MQTT port (Usually 1883)
 
 Enter the MQTT user & password
 
-Set the Root Topic to what you entered for the 'ThingName' during the ESP32 setup (defaults to ClassicMQTT)
+Set the Root Topic to what you entered as root topic in the publisher setup (defaults to ClassicMQTT)
 
 <img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig4.PNG" width="320"/>
 
 Hit Apply, restart the app.
 
-The navigation bar should initially show "MQTT Broker", click it to connect.
+Hit the 'hamburger' icon to expose the navigation bar, hit '+' and enter the classic name you used when you setup the ClassicMQTT publisher.
 
 
 
