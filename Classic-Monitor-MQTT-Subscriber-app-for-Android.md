@@ -1,4 +1,4 @@
-This version of the ClassicMonitor Android app can be setup to subscribe to MQTT messages published by the ClassicMQTT publisher. If you use a cloud based broker like dioty then your classic data can be accessed from anywhere on the internet using the Classic Monitor Android App.
+This version of the Classic Monitor Android app can be setup to subscribe to MQTT messages published by the ClassicMQTT publisher. If you use a cloud based broker like [dioty](http://www.dioty.co/) then your classic data can be accessed from anywhere on the internet using the Android App. Once you sign up for dioty go to [http://www.dioty.co/mqtt](http://www.dioty.co/mqtt) to get your connection settings that you will use in the app and the ClassicMQTT publisher.
 
 A beta version of the Classic Monitor MQTT Subscriber app for Android is available here;
 
@@ -9,13 +9,9 @@ You might be asked to allow the installation of an app from an unknown source.
 
 Once installed, open the app and go click the settings gear.
 
-Disable the Auto Detect Classic and click Apply. If the app managed to detect your classic on your local network, delete it by sliding the entry to the right.
+When the Protocol is set to MODBUS, the app accesses the classic's data directly on your local network using the MODBUS protocol as it does in the Google Play version 2.x of the app. Version 3 of the app includes a new feature that implements the MQTT subscriber protocol.
 
-<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig1.PNG" width="320"/>
-<img src="https://github.com/graham22/ClassicMQTT/blob/master/pictures/AndroidConfig2.PNG" width="320"/>
-
-
-Restart the app and click the settings gear.
+Here are the steps to configure MQTT;
 
 Set the Protocol to MQTT.
 
