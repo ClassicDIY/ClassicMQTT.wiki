@@ -3,7 +3,7 @@
 * [MQTT Explorer](http://mqtt-explorer.com/)
 
 ## MQTT 
-Below is a list of MQTT topics assuming the "ThingName" is set to "ClassicMQTT" in the ESP32 Wifi setup.
+Below is a list of MQTT topics assuming the root topic is set to "ClassicMQTT" in the setup.
 
 ## Telemetry
 * ClassicMQTT/tele/LWT = Offline
@@ -21,4 +21,4 @@ Below is a list of MQTT topics assuming the "ThingName" is set to "ClassicMQTT" 
 * SNOOZE_PUBLISH_RATE = 5 minutes
 * WAKE_PUBLISH_RATE = 5 seconds
 
-Once a Wake command is received, the ESP32 will publish "ClassicMQTT/classic/stat/info" once and "ClassicMQTT/classic/stat/readings" every 5 seconds 60 times.
+Once a Wake command is received, the code will publish "ClassicMQTT/classic/stat/info" once and "ClassicMQTT/classic/stat/readings" every 5 seconds 60 times.
