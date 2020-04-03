@@ -1,4 +1,4 @@
-This version of the ClassicMonitor Android app can be setup to subscribe to MQTT messages published by the ClassicMQTT publisher. If you use a cloud based broker like dioty then your classic data can be accessed from anywhere on the internet using this version of the Android App.
+This version of the ClassicMonitor Android app can be setup to subscribe to MQTT messages published by the ClassicMQTT publisher. If you use a cloud based broker like dioty then your classic data can be accessed from anywhere on the internet using the Classic Monitor Android App.
 
 A beta version of the Classic Monitor MQTT Subscriber app for Android is available here;
 
