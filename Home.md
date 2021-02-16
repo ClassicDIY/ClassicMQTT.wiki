@@ -1,6 +1,6 @@
 Welcome to the ClassicMQTT wiki!
 
-![](https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/MQTT_Classic.PNG)
+![Diagram](https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/MQTT_Classic.PNG)
 
 The ClassicMQTT publisher is available for both the ESP32 and the Raspberry Pi.
 
@@ -13,7 +13,6 @@ The [ESP32 ](https://usa.banggood.com/ESP32-Development-Board-WiFibluetooth-Ultr
 ## [Classic Monitor MQTT Subscriber app for Android](https://github.com/ClassicDIY/ClassicMQTT/wiki/4.-Classic-Monitor-MQTT-Subscriber-app-for-Android)
 ## [MQTT topics and message structure](https://github.com/ClassicDIY/ClassicMQTT/wiki/5.-MQTT-topics-and-message-structure)
 ## [Home Assistant Integration](https://github.com/ClassicDIY/ClassicMQTT/wiki/6.-Home-Assistant)
-
 
 
 
