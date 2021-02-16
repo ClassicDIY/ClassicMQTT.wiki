@@ -8,11 +8,7 @@ The [ESP32 ](https://usa.banggood.com/ESP32-Development-Board-WiFibluetooth-Ultr
 
 (The Raspberry Pi can be configured to support more than one controller.)
 
-## [ESP32 Classic MQTT Publisher](https://github.com/ClassicDIY/ClassicMQTT/wiki/2.-ESP32-Classic-MQTT-Publisher) 
-## [Raspberry Pi Classic MQTT Publisher](https://github.com/ClassicDIY/ClassicMQTT/wiki/3.-Raspberry-Pi-Classic-MQTT-Publisher)
-## [Classic Monitor MQTT Subscriber app for Android](https://github.com/ClassicDIY/ClassicMQTT/wiki/4.-Classic-Monitor-MQTT-Subscriber-app-for-Android)
-## [MQTT topics and message structure](https://github.com/ClassicDIY/ClassicMQTT/wiki/5.-MQTT-topics-and-message-structure)
-## [Home Assistant Integration](https://github.com/ClassicDIY/ClassicMQTT/wiki/6.-Home-Assistant)
+
 
 
 
