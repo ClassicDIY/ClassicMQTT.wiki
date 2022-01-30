@@ -1,6 +1,6 @@
 Welcome to the ClassicMQTT wiki!
 
-![Diagram](https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/MQTT_Classic.PNG)
+![Diagram](https://github.com/ClassicDIY/ClassicMQTT/blob/master/pictures/ClassicMQTT.PNG)
 
 The ClassicMQTT publisher is available for both the ESP32 and the Raspberry Pi.
 
